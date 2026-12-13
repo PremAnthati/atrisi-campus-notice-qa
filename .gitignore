@@ -1,0 +1,12 @@
+.venv/
+.audit-venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+.model-cache/
+.env
+.env.*
+.streamlit/secrets.toml
+.DS_Store
+.checks/

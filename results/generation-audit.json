@@ -1,0 +1,200 @@
+{
+  "method": "Developer-side citation review of all emitted claims. Verbatim claims were checked for equality. Three rewritten claims were compared to their cited passages in question context.",
+  "extractive_claims": 31,
+  "extractive_faithful": 31,
+  "generated_claims": 31,
+  "generated_faithful": 31,
+  "generated_verbatim": 28,
+  "generated_faithfulness_gap_percentage_points": 0,
+  "reviews": [
+    {
+      "id": "T01",
+      "citation": "N01-P02",
+      "matches_verbatim": false,
+      "faithful": true,
+      "review": "Restates the same four portal actions in the same order."
+    },
+    {
+      "id": "T02",
+      "citation": "N03-P02",
+      "matches_verbatim": true,
+      "faithful": true
+    },
+    {
+      "id": "T03",
+      "citation": "N04-P01",
+      "matches_verbatim": true,
+      "faithful": true
+    },
+    {
+      "id": "T04",
+      "citation": "N06-P01",
+      "matches_verbatim": false,
+      "faithful": true,
+      "review": "In the context of the question, the response gives the original cutoff with its time zone."
+    },
+    {
+      "id": "T05",
+      "citation": "N08-P01",
+      "matches_verbatim": true,
+      "faithful": true
+    },
+    {
+      "id": "T06",
+      "citation": "N09-P01",
+      "matches_verbatim": true,
+      "faithful": true
+    },
+    {
+      "id": "T08",
+      "citation": "N12-P01",
+      "matches_verbatim": true,
+      "faithful": true
+    },
+    {
+      "id": "T09",
+      "citation": "N13-P02",
+      "matches_verbatim": true,
+      "faithful": true
+    },
+    {
+      "id": "T10",
+      "citation": "N14-P02",
+      "matches_verbatim": true,
+      "faithful": true
+    },
+    {
+      "id": "T11",
+      "citation": "N15-P02",
+      "matches_verbatim": true,
+      "faithful": true
+    },
+    {
+      "id": "T12",
+      "citation": "N16-P01",
+      "matches_verbatim": true,
+      "faithful": true
+    },
+    {
+      "id": "T13",
+      "citation": "N18-P01",
+      "matches_verbatim": true,
+      "faithful": true
+    },
+    {
+      "id": "T14",
+      "citation": "N01-P01",
+      "matches_verbatim": true,
+      "faithful": true
+    },
+    {
+      "id": "T14",
+      "citation": "N03-P01",
+      "matches_verbatim": true,
+      "faithful": true
+    },
+    {
+      "id": "T15",
+      "citation": "N03-P02",
+      "matches_verbatim": true,
+      "faithful": true
+    },
+    {
+      "id": "T15",
+      "citation": "N03-P03",
+      "matches_verbatim": true,
+      "faithful": true
+    },
+    {
+      "id": "T16",
+      "citation": "N04-P01",
+      "matches_verbatim": false,
+      "faithful": true,
+      "review": "Restates the original submission cutoff without changing the time or time zone."
+    },
+    {
+      "id": "T16",
+      "citation": "N04-P02",
+      "matches_verbatim": true,
+      "faithful": true
+    },
+    {
+      "id": "T16",
+      "citation": "N05-P01",
+      "matches_verbatim": true,
+      "faithful": true
+    },
+    {
+      "id": "T17",
+      "citation": "N18-P02",
+      "matches_verbatim": true,
+      "faithful": true
+    },
+    {
+      "id": "T17",
+      "citation": "N18-P01",
+      "matches_verbatim": true,
+      "faithful": true
+    },
+    {
+      "id": "T18",
+      "citation": "N09-P02",
+      "matches_verbatim": true,
+      "faithful": true
+    },
+    {
+      "id": "T18",
+      "citation": "N09-P01",
+      "matches_verbatim": true,
+      "faithful": true
+    },
+    {
+      "id": "T18",
+      "citation": "N10-P01",
+      "matches_verbatim": true,
+      "faithful": true
+    },
+    {
+      "id": "T19",
+      "citation": "N13-P02",
+      "matches_verbatim": true,
+      "faithful": true
+    },
+    {
+      "id": "T19",
+      "citation": "N13-P01",
+      "matches_verbatim": true,
+      "faithful": true
+    },
+    {
+      "id": "T20",
+      "citation": "N14-P02",
+      "matches_verbatim": true,
+      "faithful": true
+    },
+    {
+      "id": "T20",
+      "citation": "N15-P01",
+      "matches_verbatim": true,
+      "faithful": true
+    },
+    {
+      "id": "T21",
+      "citation": "N11-P01",
+      "matches_verbatim": true,
+      "faithful": true
+    },
+    {
+      "id": "T21",
+      "citation": "N11-P02",
+      "matches_verbatim": true,
+      "faithful": true
+    },
+    {
+      "id": "T21",
+      "citation": "N18-P02",
+      "matches_verbatim": true,
+      "faithful": true
+    }
+  ]
+}

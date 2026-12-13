@@ -1,0 +1,179 @@
+[
+  {
+    "id": "N01",
+    "title": "Hostel registration window",
+    "date": "2026-07-27",
+    "topic": "hostel",
+    "passages": [
+      {"id": "N01-P01", "kind": "deadline", "excerpt": "Hostel registration for the August intake closes on 14 August 2026 at 5:00 p.m. IST."},
+      {"id": "N01-P02", "kind": "steps", "excerpt": "For hostel registration, open Student Services in the campus portal, select Housing, complete the room request, and save the confirmation receipt."}
+    ]
+  },
+  {
+    "id": "N02",
+    "title": "Hostel check-in document checklist",
+    "date": "2026-07-29",
+    "topic": "hostel",
+    "passages": [
+      {"id": "N02-P01", "kind": "documents", "excerpt": "For hostel registration, submit a copy of your admission letter, one government-issued photo ID, and two passport-size photographs."}
+    ]
+  },
+  {
+    "id": "N03",
+    "title": "Library card applications",
+    "date": "2026-07-28",
+    "topic": "library card",
+    "passages": [
+      {"id": "N03-P01", "kind": "deadline", "excerpt": "The first application round for library cards closes on 21 August 2026 at 4:00 p.m. IST."},
+      {"id": "N03-P02", "kind": "documents", "excerpt": "Bring your student ID and a recent passport-size photograph to apply for a library card."},
+      {"id": "N03-P03", "kind": "location", "excerpt": "Collect new library cards from the circulation desk on the ground floor of the Central Library."}
+    ]
+  },
+  {
+    "id": "N04",
+    "title": "Merit scholarship submission window",
+    "date": "2026-07-30",
+    "topic": "merit scholarship",
+    "passages": [
+      {"id": "N04-P01", "kind": "deadline", "excerpt": "Submit your merit scholarship application by 28 August 2026 at 11:59 p.m. IST."},
+      {"id": "N04-P02", "kind": "steps", "excerpt": "To apply for the merit scholarship, open Financial Aid in the campus portal, choose Merit Award, upload the attachments, and submit the form."}
+    ]
+  },
+  {
+    "id": "N05",
+    "title": "Merit award attachment list",
+    "date": "2026-08-01",
+    "topic": "merit scholarship",
+    "passages": [
+      {"id": "N05-P01", "kind": "documents", "excerpt": "Attach your previous semester marksheet and a copy of your student ID to the merit scholarship application."}
+    ]
+  },
+  {
+    "id": "N06",
+    "title": "Campus bus pass enrollment",
+    "date": "2026-08-02",
+    "topic": "bus pass",
+    "passages": [
+      {"id": "N06-P01", "kind": "deadline", "excerpt": "Applications for the campus bus pass close on 19 August 2026 at 6:00 p.m. IST."},
+      {"id": "N06-P02", "kind": "steps", "excerpt": "To register for a campus bus pass, choose your route and submit the Transport form in the campus portal."}
+    ]
+  },
+  {
+    "id": "N07",
+    "title": "Campus transport collection and rates",
+    "date": "2026-08-04",
+    "topic": "bus pass",
+    "passages": [
+      {"id": "N07-P01", "kind": "location", "excerpt": "Pick up printed bus passes at the Transport Desk beside the main gate."},
+      {"id": "N07-P02", "kind": "fee", "excerpt": "A campus bus pass costs INR 600 per month."}
+    ]
+  },
+  {
+    "id": "N08",
+    "title": "Elective add/drop registration",
+    "date": "2026-08-04",
+    "topic": "elective add/drop",
+    "passages": [
+      {"id": "N08-P01", "kind": "deadline", "excerpt": "The elective add/drop window ends on 24 August 2026 at noon IST."},
+      {"id": "N08-P02", "kind": "steps", "excerpt": "To change an elective, open Course Planner, remove the old elective, add the replacement, and confirm the revised schedule."}
+    ]
+  },
+  {
+    "id": "N09",
+    "title": "Sports trials sign-up",
+    "date": "2026-08-05",
+    "topic": "sports trials",
+    "passages": [
+      {"id": "N09-P01", "kind": "deadline", "excerpt": "Sign-ups for the sports trials close on 20 August 2026 at 5:00 p.m. IST."},
+      {"id": "N09-P02", "kind": "location", "excerpt": "The sports trials take place at the North Athletic Ground."}
+    ]
+  },
+  {
+    "id": "N10",
+    "title": "Sports trials desk checklist",
+    "date": "2026-08-06",
+    "topic": "sports trials",
+    "passages": [
+      {"id": "N10-P01", "kind": "documents", "excerpt": "Bring a student ID and a signed fitness declaration to the sports trials check-in desk."}
+    ]
+  },
+  {
+    "id": "N11",
+    "title": "Exam retake application",
+    "date": "2026-08-06",
+    "topic": "exam retake",
+    "passages": [
+      {"id": "N11-P01", "kind": "deadline", "excerpt": "The exam retake application closes on 31 August 2026 at 4:00 p.m. IST."},
+      {"id": "N11-P02", "kind": "fee", "excerpt": "The exam retake fee is INR 350 per paper."}
+    ]
+  },
+  {
+    "id": "N12",
+    "title": "Project showcase entry",
+    "date": "2026-08-07",
+    "topic": "project showcase",
+    "passages": [
+      {"id": "N12-P01", "kind": "deadline", "excerpt": "Register for the project showcase by 2 September 2026 at 6:00 p.m. IST."},
+      {"id": "N12-P02", "kind": "steps", "excerpt": "To enter the project showcase, create one Team Events entry, add the members, and submit a brief project abstract."}
+    ]
+  },
+  {
+    "id": "N13",
+    "title": "Student ID replacement",
+    "date": "2026-08-07",
+    "topic": "id replacement",
+    "passages": [
+      {"id": "N13-P01", "kind": "fee", "excerpt": "Replacing a lost student ID costs INR 200."},
+      {"id": "N13-P02", "kind": "documents", "excerpt": "For a replacement student ID, submit a copy of a government-issued photo ID and the signed lost-card declaration."}
+    ]
+  },
+  {
+    "id": "N14",
+    "title": "Welcome orientation schedule",
+    "date": "2026-08-08",
+    "topic": "orientation",
+    "passages": [
+      {"id": "N14-P01", "kind": "date", "excerpt": "The welcome orientation begins on 17 August 2026 at 10:00 a.m. IST."},
+      {"id": "N14-P02", "kind": "location", "excerpt": "The orientation takes place in the Main Auditorium."}
+    ]
+  },
+  {
+    "id": "N15",
+    "title": "Lab safety induction booking",
+    "date": "2026-08-08",
+    "topic": "lab safety induction",
+    "passages": [
+      {"id": "N15-P01", "kind": "deadline", "excerpt": "Reserve an induction slot by 26 August 2026 at 3:00 p.m. IST."},
+      {"id": "N15-P02", "kind": "steps", "excerpt": "To book the lab safety induction, open Training in the portal, choose a session, and reserve one available seat."}
+    ]
+  },
+  {
+    "id": "N16",
+    "title": "Volunteer fair registration",
+    "date": "2026-08-09",
+    "topic": "volunteer fair",
+    "passages": [
+      {"id": "N16-P01", "kind": "deadline", "excerpt": "The volunteer fair registration deadline is 25 August 2026 at 5:00 p.m. IST."},
+      {"id": "N16-P02", "kind": "location", "excerpt": "The volunteer fair notice from Student Affairs lists Seminar Room 2 as the venue."}
+    ]
+  },
+  {
+    "id": "N17",
+    "title": "Volunteer fair logistics circular",
+    "date": "2026-08-09",
+    "topic": "volunteer fair",
+    "passages": [
+      {"id": "N17-P01", "kind": "location", "excerpt": "The volunteer fair logistics circular lists the East Hall as the venue."}
+    ]
+  },
+  {
+    "id": "N18",
+    "title": "Transcript request counter",
+    "date": "2026-08-10",
+    "topic": "transcript",
+    "passages": [
+      {"id": "N18-P01", "kind": "steps", "excerpt": "To request a transcript, open Academic Records in the campus portal, choose Transcript, enter the delivery option, and submit the request."},
+      {"id": "N18-P02", "kind": "fee", "excerpt": "An official transcript costs INR 150 per copy."}
+    ]
+  }
+]

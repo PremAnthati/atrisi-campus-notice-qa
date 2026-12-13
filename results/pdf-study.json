@@ -1,0 +1,1364 @@
+{
+  "manifest_documents": 65,
+  "indexed_documents": 65,
+  "processing_failures": [],
+  "before": {
+    "pages_processed": 201,
+    "sparse_pages": 69,
+    "ocr_recovered": 0,
+    "ocr_errors": 0,
+    "table_pages": 0,
+    "table_rows": 0,
+    "date_pages": 33,
+    "chunks": 132
+  },
+  "after": {
+    "pages_processed": 201,
+    "sparse_pages": 69,
+    "ocr_recovered": 66,
+    "ocr_errors": 2,
+    "table_pages": 41,
+    "table_rows": 454,
+    "date_pages": 62,
+    "chunks": 834
+  },
+  "documents": [
+    {
+      "id": "Da30a44dd5a",
+      "sha256": "2a8bab34e073b9ddd88bd74cd90e57032be950822778e2983824b472a0a9448f",
+      "pages_processed": 10,
+      "sparse_pages": 8,
+      "ocr_recovered": 6,
+      "ocr_errors": 2,
+      "table_pages": 1,
+      "table_rows": 5,
+      "date_pages": 2,
+      "chunks": 20,
+      "document_pages": 10
+    },
+    {
+      "id": "D69dadd21f5",
+      "sha256": "bd07351dafa0d1c2d6368a52e37136b3a37e9c0035b24fb1062302a334122c47",
+      "pages_processed": 1,
+      "sparse_pages": 0,
+      "ocr_recovered": 0,
+      "ocr_errors": 0,
+      "table_pages": 0,
+      "table_rows": 0,
+      "date_pages": 1,
+      "chunks": 2,
+      "document_pages": 1
+    },
+    {
+      "id": "De2e031bdff",
+      "sha256": "f3df984f44242f6b2c197f652fbc9eb8c4610880f247f9512744d386a3c780d9",
+      "pages_processed": 5,
+      "sparse_pages": 0,
+      "ocr_recovered": 0,
+      "ocr_errors": 0,
+      "table_pages": 0,
+      "table_rows": 0,
+      "date_pages": 1,
+      "chunks": 8,
+      "document_pages": 5
+    },
+    {
+      "id": "D6d4288ae57",
+      "sha256": "815413c14994bd39d4df41dc8220bdabdfe2ba3dcd67e4b8483eaa9ce9d556ad",
+      "pages_processed": 9,
+      "sparse_pages": 7,
+      "ocr_recovered": 7,
+      "ocr_errors": 0,
+      "table_pages": 1,
+      "table_rows": 4,
+      "date_pages": 2,
+      "chunks": 22,
+      "document_pages": 9
+    },
+    {
+      "id": "Dac102798b2",
+      "sha256": "dde7acca8bd8aa270b0456ee312e08534f3e270f016d278f81f421792532f168",
+      "pages_processed": 1,
+      "sparse_pages": 0,
+      "ocr_recovered": 0,
+      "ocr_errors": 0,
+      "table_pages": 0,
+      "table_rows": 0,
+      "date_pages": 1,
+      "chunks": 3,
+      "document_pages": 1
+    },
+    {
+      "id": "D9cf586b3f1",
+      "sha256": "5728173ccad740de58bc70828d6f6a525cafaafe76d49e76e0fe8f8b8de4b83f",
+      "pages_processed": 3,
+      "sparse_pages": 0,
+      "ocr_recovered": 0,
+      "ocr_errors": 0,
+      "table_pages": 0,
+      "table_rows": 0,
+      "date_pages": 3,
+      "chunks": 6,
+      "document_pages": 3
+    },
+    {
+      "id": "Dc3beb12be2",
+      "sha256": "80d40cfd552c2fae9483145fc7633b04d4b1edcf7d70df57aa32e14ae6507b8e",
+      "pages_processed": 2,
+      "sparse_pages": 0,
+      "ocr_recovered": 0,
+      "ocr_errors": 0,
+      "table_pages": 0,
+      "table_rows": 0,
+      "date_pages": 1,
+      "chunks": 6,
+      "document_pages": 2
+    },
+    {
+      "id": "De17634ffb2",
+      "sha256": "6176b31ea551e612cd79ab18c49b2ec167a45d306dd6cf6ad6fa87fb1aea80b6",
+      "pages_processed": 2,
+      "sparse_pages": 0,
+      "ocr_recovered": 0,
+      "ocr_errors": 0,
+      "table_pages": 0,
+      "table_rows": 0,
+      "date_pages": 1,
+      "chunks": 7,
+      "document_pages": 2
+    },
+    {
+      "id": "Dcc5d2fd08e",
+      "sha256": "f369469602dd3da925ca7398be4cedd572bdc04e9f86e3c83a1e8fd2236d9ee6",
+      "pages_processed": 4,
+      "sparse_pages": 4,
+      "ocr_recovered": 4,
+      "ocr_errors": 0,
+      "table_pages": 0,
+      "table_rows": 0,
+      "date_pages": 2,
+      "chunks": 12,
+      "document_pages": 4
+    },
+    {
+      "id": "D14d8cf1d77",
+      "sha256": "0bf04a06f33567f70f559fa8d5522f6cca9353fe1c5b7a639c41389dfc6f4282",
+      "pages_processed": 8,
+      "sparse_pages": 8,
+      "ocr_recovered": 8,
+      "ocr_errors": 0,
+      "table_pages": 0,
+      "table_rows": 0,
+      "date_pages": 2,
+      "chunks": 16,
+      "document_pages": 8
+    },
+    {
+      "id": "Deb7feb486f",
+      "sha256": "389bce9e46ece008bf9c252f5ada1d2b36d6940b6de57a7a4ca247702094b465",
+      "pages_processed": 7,
+      "sparse_pages": 2,
+      "ocr_recovered": 1,
+      "ocr_errors": 0,
+      "table_pages": 3,
+      "table_rows": 18,
+      "date_pages": 1,
+      "chunks": 27,
+      "document_pages": 7
+    },
+    {
+      "id": "Ddcb441a607",
+      "sha256": "02365155efae6af4ed140dab31366884bea4461e6df5fc25f4ad3c29d8cd15d7",
+      "pages_processed": 7,
+      "sparse_pages": 0,
+      "ocr_recovered": 0,
+      "ocr_errors": 0,
+      "table_pages": 3,
+      "table_rows": 18,
+      "date_pages": 1,
+      "chunks": 27,
+      "document_pages": 7
+    },
+    {
+      "id": "Dc18de937b7",
+      "sha256": "ca6df1530a8ca633b36f95d89c784c0c0ed29790957556dd51b176c728ecfc54",
+      "pages_processed": 8,
+      "sparse_pages": 0,
+      "ocr_recovered": 0,
+      "ocr_errors": 0,
+      "table_pages": 3,
+      "table_rows": 78,
+      "date_pages": 2,
+      "chunks": 97,
+      "document_pages": 8
+    },
+    {
+      "id": "D085f049b4b",
+      "sha256": "2ce7187d2fb47622ebe50984747f3c0c16d43eec4e532389d5a13935a15baca7",
+      "pages_processed": 8,
+      "sparse_pages": 0,
+      "ocr_recovered": 0,
+      "ocr_errors": 0,
+      "table_pages": 3,
+      "table_rows": 82,
+      "date_pages": 2,
+      "chunks": 100,
+      "document_pages": 8
+    },
+    {
+      "id": "D93227e302a",
+      "sha256": "fc7dc6b10623820ed9408a63f4fc7e6a45779bb247ebf7f5b42c8579f8bf2162",
+      "pages_processed": 6,
+      "sparse_pages": 0,
+      "ocr_recovered": 0,
+      "ocr_errors": 0,
+      "table_pages": 3,
+      "table_rows": 82,
+      "date_pages": 2,
+      "chunks": 99,
+      "document_pages": 6
+    },
+    {
+      "id": "Ddd99317c62",
+      "sha256": "53413133d0a0ffb5020a92630e10d2437b78adf122fa773557d4d48888cb5867",
+      "pages_processed": 6,
+      "sparse_pages": 0,
+      "ocr_recovered": 0,
+      "ocr_errors": 0,
+      "table_pages": 3,
+      "table_rows": 73,
+      "date_pages": 2,
+      "chunks": 89,
+      "document_pages": 6
+    },
+    {
+      "id": "D55235722fd",
+      "sha256": "ee5e816abbac9649593e198074931d651219fab722c602a8c1c642b5d8765ab3",
+      "pages_processed": 3,
+      "sparse_pages": 3,
+      "ocr_recovered": 3,
+      "ocr_errors": 0,
+      "table_pages": 0,
+      "table_rows": 0,
+      "date_pages": 2,
+      "chunks": 5,
+      "document_pages": 3
+    },
+    {
+      "id": "D5efec11e83",
+      "sha256": "9f8695ebc11bef2fad37aa9c41d2d20618ee5de95ace41418bb354c861988525",
+      "pages_processed": 2,
+      "sparse_pages": 0,
+      "ocr_recovered": 0,
+      "ocr_errors": 0,
+      "table_pages": 0,
+      "table_rows": 0,
+      "date_pages": 0,
+      "chunks": 2,
+      "document_pages": 2
+    },
+    {
+      "id": "D32acb3afbe",
+      "sha256": "17be8956b7cb9a3bacabad1d76fc5813f8f22211bff06ebbc6843ec19693ed61",
+      "pages_processed": 4,
+      "sparse_pages": 0,
+      "ocr_recovered": 0,
+      "ocr_errors": 0,
+      "table_pages": 4,
+      "table_rows": 8,
+      "date_pages": 0,
+      "chunks": 20,
+      "document_pages": 4
+    },
+    {
+      "id": "D3bd6196ac3",
+      "sha256": "2bd93ef4b9399d8bdd0ac0ae7c2d47330b9cdd0349e2cf9b08a7c35ed84e7348",
+      "pages_processed": 4,
+      "sparse_pages": 4,
+      "ocr_recovered": 4,
+      "ocr_errors": 0,
+      "table_pages": 0,
+      "table_rows": 0,
+      "date_pages": 1,
+      "chunks": 10,
+      "document_pages": 4
+    },
+    {
+      "id": "D3437ce6c21",
+      "sha256": "9fca95a9b446c6b18db61859988e1d21f506fc363dbfacbdc4a4b05c2650cd05",
+      "pages_processed": 2,
+      "sparse_pages": 0,
+      "ocr_recovered": 0,
+      "ocr_errors": 0,
+      "table_pages": 2,
+      "table_rows": 6,
+      "date_pages": 0,
+      "chunks": 9,
+      "document_pages": 2
+    },
+    {
+      "id": "D603aa7e051",
+      "sha256": "bf89179e8479af6c2521881cc75933ce570e48d9c0359b99057b5c51be2091fb",
+      "pages_processed": 1,
+      "sparse_pages": 0,
+      "ocr_recovered": 0,
+      "ocr_errors": 0,
+      "table_pages": 1,
+      "table_rows": 1,
+      "date_pages": 0,
+      "chunks": 2,
+      "document_pages": 1
+    },
+    {
+      "id": "Db76f028d93",
+      "sha256": "3729ec6f01fc54081e5b45bef9c547552b1d8a2e3157a49b06e625944918f3d5",
+      "pages_processed": 2,
+      "sparse_pages": 0,
+      "ocr_recovered": 0,
+      "ocr_errors": 0,
+      "table_pages": 1,
+      "table_rows": 13,
+      "date_pages": 0,
+      "chunks": 19,
+      "document_pages": 2
+    },
+    {
+      "id": "D2177a2504d",
+      "sha256": "55637269cad065095eb240bfdd67c38e8b9bd539f3089e572c7adf052e38f813",
+      "pages_processed": 2,
+      "sparse_pages": 0,
+      "ocr_recovered": 0,
+      "ocr_errors": 0,
+      "table_pages": 0,
+      "table_rows": 0,
+      "date_pages": 0,
+      "chunks": 5,
+      "document_pages": 2
+    },
+    {
+      "id": "D8dde6390b6",
+      "sha256": "8b1c5b861a19bfef8b477da815a543a58bac13060089ad90aa748e0de86091f4",
+      "pages_processed": 2,
+      "sparse_pages": 2,
+      "ocr_recovered": 2,
+      "ocr_errors": 0,
+      "table_pages": 0,
+      "table_rows": 0,
+      "date_pages": 0,
+      "chunks": 3,
+      "document_pages": 2
+    },
+    {
+      "id": "Dac59060f84",
+      "sha256": "4bbd4256dd3a34141e6e9a14e1c702180340b2c6356f68e9ba03c44b58b7b936",
+      "pages_processed": 2,
+      "sparse_pages": 0,
+      "ocr_recovered": 0,
+      "ocr_errors": 0,
+      "table_pages": 1,
+      "table_rows": 12,
+      "date_pages": 0,
+      "chunks": 16,
+      "document_pages": 2
+    },
+    {
+      "id": "Dfc7097002f",
+      "sha256": "a630314b06c4b397b4ca176ee4a8eb9ce4f43089e5207f10262a445df5a750d4",
+      "pages_processed": 2,
+      "sparse_pages": 0,
+      "ocr_recovered": 0,
+      "ocr_errors": 0,
+      "table_pages": 1,
+      "table_rows": 12,
+      "date_pages": 0,
+      "chunks": 16,
+      "document_pages": 2
+    },
+    {
+      "id": "D352ea03492",
+      "sha256": "c8cc1a07ef63e5aa8171a1c7c8312c7346d6523dcb731eb3e8081b9cf7f2790d",
+      "pages_processed": 4,
+      "sparse_pages": 0,
+      "ocr_recovered": 0,
+      "ocr_errors": 0,
+      "table_pages": 0,
+      "table_rows": 0,
+      "date_pages": 2,
+      "chunks": 8,
+      "document_pages": 4
+    },
+    {
+      "id": "D0727544ba7",
+      "sha256": "203613a5ab72c9605f42ccd0f0dc7c0861533886822a925a2049663d4bf3320b",
+      "pages_processed": 4,
+      "sparse_pages": 0,
+      "ocr_recovered": 0,
+      "ocr_errors": 0,
+      "table_pages": 0,
+      "table_rows": 0,
+      "date_pages": 1,
+      "chunks": 9,
+      "document_pages": 4
+    },
+    {
+      "id": "Db1e166aff0",
+      "sha256": "350f0284c9af76ee79d489689fdbde211439797942e34319258ed5317125e467",
+      "pages_processed": 4,
+      "sparse_pages": 0,
+      "ocr_recovered": 0,
+      "ocr_errors": 0,
+      "table_pages": 1,
+      "table_rows": 1,
+      "date_pages": 0,
+      "chunks": 10,
+      "document_pages": 4
+    },
+    {
+      "id": "Da6b8f33057",
+      "sha256": "7db08342b2f2b0e23fdb1f4e3cbff33c78b518f215aaaea15f18926c748c7b08",
+      "pages_processed": 2,
+      "sparse_pages": 0,
+      "ocr_recovered": 0,
+      "ocr_errors": 0,
+      "table_pages": 0,
+      "table_rows": 0,
+      "date_pages": 2,
+      "chunks": 7,
+      "document_pages": 2
+    },
+    {
+      "id": "D593379f47c",
+      "sha256": "6f3b9204742d6fb554e95fc02f672679ed3ffe7f34a7474e8716763b3021ffb3",
+      "pages_processed": 2,
+      "sparse_pages": 0,
+      "ocr_recovered": 0,
+      "ocr_errors": 0,
+      "table_pages": 1,
+      "table_rows": 1,
+      "date_pages": 0,
+      "chunks": 5,
+      "document_pages": 2
+    },
+    {
+      "id": "D68a7840994",
+      "sha256": "98096b92ca9854685be86d178a2f8ee1edb09e5f269497ec75e4b1b14b092abb",
+      "pages_processed": 6,
+      "sparse_pages": 0,
+      "ocr_recovered": 0,
+      "ocr_errors": 0,
+      "table_pages": 0,
+      "table_rows": 0,
+      "date_pages": 0,
+      "chunks": 10,
+      "document_pages": 6
+    },
+    {
+      "id": "D5d8bcc97cb",
+      "sha256": "19379c8dd6a69d311cd84ae660106b63b8c8e55ceacbd5f03a33fb2044025406",
+      "pages_processed": 1,
+      "sparse_pages": 0,
+      "ocr_recovered": 0,
+      "ocr_errors": 0,
+      "table_pages": 0,
+      "table_rows": 0,
+      "date_pages": 1,
+      "chunks": 1,
+      "document_pages": 1
+    },
+    {
+      "id": "D5198a55bf6",
+      "sha256": "e31344714171510d8749dee3028c1f4391b0a1ed02be519f2ce57b508502c423",
+      "pages_processed": 1,
+      "sparse_pages": 0,
+      "ocr_recovered": 0,
+      "ocr_errors": 0,
+      "table_pages": 0,
+      "table_rows": 0,
+      "date_pages": 1,
+      "chunks": 1,
+      "document_pages": 1
+    },
+    {
+      "id": "D4cc7d35816",
+      "sha256": "0d5642410a152b0a1cc3cb4c062a7a646e30791cfd23e1b4d17cf53d28e8b6e5",
+      "pages_processed": 2,
+      "sparse_pages": 1,
+      "ocr_recovered": 1,
+      "ocr_errors": 0,
+      "table_pages": 0,
+      "table_rows": 0,
+      "date_pages": 1,
+      "chunks": 4,
+      "document_pages": 2
+    },
+    {
+      "id": "D6f2f7c3a5a",
+      "sha256": "74913f7d44bc02a83901c884515d10f5ef0815549fb2e67a66df8b7f8e9bdca0",
+      "pages_processed": 1,
+      "sparse_pages": 0,
+      "ocr_recovered": 0,
+      "ocr_errors": 0,
+      "table_pages": 0,
+      "table_rows": 0,
+      "date_pages": 1,
+      "chunks": 1,
+      "document_pages": 1
+    },
+    {
+      "id": "D70001999fc",
+      "sha256": "e37cb31b35677c9ec5e95061dadf430b680137f65b5fd19f33ed1bc15d0341f6",
+      "pages_processed": 1,
+      "sparse_pages": 1,
+      "ocr_recovered": 1,
+      "ocr_errors": 0,
+      "table_pages": 0,
+      "table_rows": 0,
+      "date_pages": 1,
+      "chunks": 2,
+      "document_pages": 1
+    },
+    {
+      "id": "Df6349cd35f",
+      "sha256": "c3a9cf2ac3136d0ac18bad10d7886a3edcdc1e06abed3409dd8961f57c91ef52",
+      "pages_processed": 1,
+      "sparse_pages": 1,
+      "ocr_recovered": 1,
+      "ocr_errors": 0,
+      "table_pages": 0,
+      "table_rows": 0,
+      "date_pages": 1,
+      "chunks": 1,
+      "document_pages": 1
+    },
+    {
+      "id": "D6af156992c",
+      "sha256": "673b9ac884dbb3ebc0de625a3228eb3432de85a7fa61a6418f1c4c64197d3ee4",
+      "pages_processed": 1,
+      "sparse_pages": 1,
+      "ocr_recovered": 1,
+      "ocr_errors": 0,
+      "table_pages": 0,
+      "table_rows": 0,
+      "date_pages": 1,
+      "chunks": 1,
+      "document_pages": 1
+    },
+    {
+      "id": "D0b4cf5cebb",
+      "sha256": "2ce6b342e6e323935ec07a50e9079972891368e35d3d6aca6c38efe9f8dab78c",
+      "pages_processed": 1,
+      "sparse_pages": 1,
+      "ocr_recovered": 1,
+      "ocr_errors": 0,
+      "table_pages": 0,
+      "table_rows": 0,
+      "date_pages": 0,
+      "chunks": 1,
+      "document_pages": 1
+    },
+    {
+      "id": "D048e204706",
+      "sha256": "e3e3bb5afcc98e8b84a7bd7b1d06cad3af2f54966b9d93af0f867880c1286985",
+      "pages_processed": 1,
+      "sparse_pages": 1,
+      "ocr_recovered": 1,
+      "ocr_errors": 0,
+      "table_pages": 0,
+      "table_rows": 0,
+      "date_pages": 0,
+      "chunks": 1,
+      "document_pages": 1
+    },
+    {
+      "id": "D8d691c57a6",
+      "sha256": "f23b7624aad602e1edafb931d6aadf410542fa4ecd10d7e8de57e1f2393e2234",
+      "pages_processed": 9,
+      "sparse_pages": 1,
+      "ocr_recovered": 1,
+      "ocr_errors": 0,
+      "table_pages": 8,
+      "table_rows": 24,
+      "date_pages": 0,
+      "chunks": 43,
+      "document_pages": 9
+    },
+    {
+      "id": "D9896366cb0",
+      "sha256": "69381eefba19c24a0d88cd144ad34488a1b3b66a8c122408a254bf42a24a8938",
+      "pages_processed": 1,
+      "sparse_pages": 1,
+      "ocr_recovered": 1,
+      "ocr_errors": 0,
+      "table_pages": 0,
+      "table_rows": 0,
+      "date_pages": 1,
+      "chunks": 1,
+      "document_pages": 1
+    },
+    {
+      "id": "Df0b045b438",
+      "sha256": "1eed40d7bf48a31345f4e760a06d33efd3c32c245cf19127534210e2ce64d93f",
+      "pages_processed": 2,
+      "sparse_pages": 2,
+      "ocr_recovered": 2,
+      "ocr_errors": 0,
+      "table_pages": 0,
+      "table_rows": 0,
+      "date_pages": 1,
+      "chunks": 3,
+      "document_pages": 2
+    },
+    {
+      "id": "Df51d1cf5ab",
+      "sha256": "532b1c9ad7b33e0360ded0cdcc0f026238253b9903626bdb16cd8970af19a6dd",
+      "pages_processed": 1,
+      "sparse_pages": 1,
+      "ocr_recovered": 1,
+      "ocr_errors": 0,
+      "table_pages": 0,
+      "table_rows": 0,
+      "date_pages": 1,
+      "chunks": 2,
+      "document_pages": 1
+    },
+    {
+      "id": "Dd03d830c4d",
+      "sha256": "5a63ffc6757040a048b37b3f2b2dac9cb878e5283f205ce7e21bec61344738fa",
+      "pages_processed": 3,
+      "sparse_pages": 3,
+      "ocr_recovered": 3,
+      "ocr_errors": 0,
+      "table_pages": 0,
+      "table_rows": 0,
+      "date_pages": 3,
+      "chunks": 7,
+      "document_pages": 3
+    },
+    {
+      "id": "Dcb3fef86eb",
+      "sha256": "ba9cd36548c4c4e11a24b16f5461200ce60f7463e7dcf6bdfd13287ccb4f45da",
+      "pages_processed": 1,
+      "sparse_pages": 0,
+      "ocr_recovered": 0,
+      "ocr_errors": 0,
+      "table_pages": 0,
+      "table_rows": 0,
+      "date_pages": 1,
+      "chunks": 2,
+      "document_pages": 1
+    },
+    {
+      "id": "Dd24e96bddd",
+      "sha256": "9cb04506d1458e756f800438a75787c8ae12d8cd3c4a260ba803d8a4aa278538",
+      "pages_processed": 3,
+      "sparse_pages": 0,
+      "ocr_recovered": 0,
+      "ocr_errors": 0,
+      "table_pages": 0,
+      "table_rows": 0,
+      "date_pages": 0,
+      "chunks": 6,
+      "document_pages": 3
+    },
+    {
+      "id": "Dd461da79b2",
+      "sha256": "3e115fdfefe921129088b959f153258369bdca9ffa9433a8451719da1a8f1b4b",
+      "pages_processed": 1,
+      "sparse_pages": 0,
+      "ocr_recovered": 0,
+      "ocr_errors": 0,
+      "table_pages": 0,
+      "table_rows": 0,
+      "date_pages": 0,
+      "chunks": 1,
+      "document_pages": 1
+    },
+    {
+      "id": "Db27e75aba7",
+      "sha256": "c9cfe3f9b6b0981c5c7a99f9b6f75f33a57c6079f8eb817ffe31065a0ecf83ef",
+      "pages_processed": 3,
+      "sparse_pages": 3,
+      "ocr_recovered": 3,
+      "ocr_errors": 0,
+      "table_pages": 0,
+      "table_rows": 0,
+      "date_pages": 0,
+      "chunks": 4,
+      "document_pages": 3
+    },
+    {
+      "id": "D2614933502",
+      "sha256": "e4c040f8329eeb7a9924b5cdec18aeb289e92a453909f9e3b4b1ff3df0d4f1ca",
+      "pages_processed": 1,
+      "sparse_pages": 0,
+      "ocr_recovered": 0,
+      "ocr_errors": 0,
+      "table_pages": 1,
+      "table_rows": 16,
+      "date_pages": 0,
+      "chunks": 18,
+      "document_pages": 1
+    },
+    {
+      "id": "D7194f6ff56",
+      "sha256": "da46359cc56c6c2ef61e4910d0e0b97e13598d26df45fb43085a30d35f7b0b5b",
+      "pages_processed": 17,
+      "sparse_pages": 0,
+      "ocr_recovered": 0,
+      "ocr_errors": 0,
+      "table_pages": 0,
+      "table_rows": 0,
+      "date_pages": 2,
+      "chunks": 17,
+      "document_pages": 17
+    },
+    {
+      "id": "D04eeee343a",
+      "sha256": "4d1f7d7a0884d11cbe70d7f49216f5488f9dc1ec26314a3e9c4f74df950aabd5",
+      "pages_processed": 2,
+      "sparse_pages": 2,
+      "ocr_recovered": 2,
+      "ocr_errors": 0,
+      "table_pages": 0,
+      "table_rows": 0,
+      "date_pages": 0,
+      "chunks": 3,
+      "document_pages": 2
+    },
+    {
+      "id": "Dc304555ed5",
+      "sha256": "722c527e869f39820f47ace973a7131363997dc149cd47ba15c0a58687e05617",
+      "pages_processed": 1,
+      "sparse_pages": 1,
+      "ocr_recovered": 1,
+      "ocr_errors": 0,
+      "table_pages": 0,
+      "table_rows": 0,
+      "date_pages": 1,
+      "chunks": 2,
+      "document_pages": 1
+    },
+    {
+      "id": "D7c94b6588a",
+      "sha256": "282651eb8b085992f845feafc0c63e0444a0575be57cf0a8364f9a9fbc4840db",
+      "pages_processed": 1,
+      "sparse_pages": 1,
+      "ocr_recovered": 1,
+      "ocr_errors": 0,
+      "table_pages": 0,
+      "table_rows": 0,
+      "date_pages": 1,
+      "chunks": 2,
+      "document_pages": 1
+    },
+    {
+      "id": "Dfe9de9f9e2",
+      "sha256": "b0313d03704a8af2b09e64e7e2ebe6a2bf311406f48770ddd488e7be2473631d",
+      "pages_processed": 1,
+      "sparse_pages": 1,
+      "ocr_recovered": 1,
+      "ocr_errors": 0,
+      "table_pages": 0,
+      "table_rows": 0,
+      "date_pages": 1,
+      "chunks": 1,
+      "document_pages": 1
+    },
+    {
+      "id": "Da7aa6f6c03",
+      "sha256": "5ee3d5c98ca5b82555a3d66ad3a2acef5257fd896c541a760f69351c358cb25d",
+      "pages_processed": 1,
+      "sparse_pages": 1,
+      "ocr_recovered": 1,
+      "ocr_errors": 0,
+      "table_pages": 0,
+      "table_rows": 0,
+      "date_pages": 1,
+      "chunks": 1,
+      "document_pages": 1
+    },
+    {
+      "id": "Dc4e0f7d087",
+      "sha256": "1d65fbc2ebb4aa5f63fe1806296dcc2cca0e489681a352d963c34dae712a9ef4",
+      "pages_processed": 1,
+      "sparse_pages": 1,
+      "ocr_recovered": 1,
+      "ocr_errors": 0,
+      "table_pages": 0,
+      "table_rows": 0,
+      "date_pages": 1,
+      "chunks": 1,
+      "document_pages": 1
+    },
+    {
+      "id": "Dd33415ff3d",
+      "sha256": "70a310d166bb6960937ef5dc8c0ea5a204aeee00f9f017dbdbe0866fc3966f3b",
+      "pages_processed": 1,
+      "sparse_pages": 1,
+      "ocr_recovered": 1,
+      "ocr_errors": 0,
+      "table_pages": 0,
+      "table_rows": 0,
+      "date_pages": 1,
+      "chunks": 1,
+      "document_pages": 1
+    },
+    {
+      "id": "Dacad806184",
+      "sha256": "e7ec846b93858eebe8d2b387084828b2058303231839da9ab008d647b728b30e",
+      "pages_processed": 1,
+      "sparse_pages": 1,
+      "ocr_recovered": 1,
+      "ocr_errors": 0,
+      "table_pages": 0,
+      "table_rows": 0,
+      "date_pages": 1,
+      "chunks": 1,
+      "document_pages": 1
+    },
+    {
+      "id": "D8a7bf79125",
+      "sha256": "a2858f4579395154bfd9dc7bb45c31cd1686a56b2d852e52917441a80803ff01",
+      "pages_processed": 1,
+      "sparse_pages": 1,
+      "ocr_recovered": 1,
+      "ocr_errors": 0,
+      "table_pages": 0,
+      "table_rows": 0,
+      "date_pages": 1,
+      "chunks": 1,
+      "document_pages": 1
+    },
+    {
+      "id": "D0e364ad9d1",
+      "sha256": "f2f3c64f8a859b0e317737c7ebf0bdbe86fc540c6d8efe90132e16f2ec49ead1",
+      "pages_processed": 1,
+      "sparse_pages": 1,
+      "ocr_recovered": 1,
+      "ocr_errors": 0,
+      "table_pages": 0,
+      "table_rows": 0,
+      "date_pages": 1,
+      "chunks": 2,
+      "document_pages": 1
+    },
+    {
+      "id": "D6598b067e8",
+      "sha256": "135a449fe117ba4ee186fb32ccb8feccd0820859c1b5763b414151ab5415ac14",
+      "pages_processed": 1,
+      "sparse_pages": 1,
+      "ocr_recovered": 1,
+      "ocr_errors": 0,
+      "table_pages": 0,
+      "table_rows": 0,
+      "date_pages": 1,
+      "chunks": 2,
+      "document_pages": 1
+    },
+    {
+      "id": "D44500c659a",
+      "sha256": "f98e7eed3e400f97ffd60068547aecb90d4afb7dec8dda38c663806e1115339d",
+      "pages_processed": 2,
+      "sparse_pages": 2,
+      "ocr_recovered": 2,
+      "ocr_errors": 0,
+      "table_pages": 0,
+      "table_rows": 0,
+      "date_pages": 2,
+      "chunks": 3,
+      "document_pages": 2
+    }
+  ],
+  "page_retrieval": {
+    "baseline": [
+      {
+        "id": "R01",
+        "type": "ocr",
+        "question": "What date does IIT Delhi's second semester 2026-27 online academic fee collection start?",
+        "gold_pages": [
+          [
+            "Da30a44dd5a",
+            5
+          ]
+        ],
+        "top_3_pages": [
+          [
+            "D6d4288ae57",
+            5
+          ],
+          [
+            "D9cf586b3f1",
+            2
+          ],
+          [
+            "D93227e302a",
+            5
+          ]
+        ],
+        "recall_at_3": 0.0,
+        "reciprocal_rank": 0
+      },
+      {
+        "id": "R02",
+        "type": "dates",
+        "question": "Which IIT Delhi 2026-27 fee circular gives the 2027-01-16 deadline for eligible MSR and PhD students to email a fellowship certificate?",
+        "gold_pages": [
+          [
+            "Da30a44dd5a",
+            5
+          ]
+        ],
+        "top_3_pages": [
+          [
+            "D9cf586b3f1",
+            1
+          ],
+          [
+            "D68a7840994",
+            3
+          ],
+          [
+            "D9cf586b3f1",
+            2
+          ]
+        ],
+        "recall_at_3": 0.0,
+        "reciprocal_rank": 0
+      },
+      {
+        "id": "R03",
+        "type": "ocr",
+        "question": "Where are the instructions for paying July 2026 IIT Delhi first semester fees without a late fee?",
+        "gold_pages": [
+          [
+            "D6d4288ae57",
+            5
+          ]
+        ],
+        "top_3_pages": [
+          [
+            "D6d4288ae57",
+            5
+          ],
+          [
+            "Ddcb441a607",
+            7
+          ],
+          [
+            "Deb7feb486f",
+            7
+          ]
+        ],
+        "recall_at_3": 1.0,
+        "reciprocal_rank": 1.0
+      },
+      {
+        "id": "R04",
+        "type": "tables",
+        "question": "In revised IIT Delhi 2025 UG entry fees, what is the B.Tech tuition fee for general OBC EWS students with family income up to five lakh?",
+        "gold_pages": [
+          [
+            "Deb7feb486f",
+            1
+          ]
+        ],
+        "top_3_pages": [
+          [
+            "Deb7feb486f",
+            1
+          ],
+          [
+            "Deb7feb486f",
+            2
+          ],
+          [
+            "Ddcb441a607",
+            1
+          ]
+        ],
+        "recall_at_3": 1.0,
+        "reciprocal_rank": 1.0
+      },
+      {
+        "id": "R05",
+        "type": "tables",
+        "question": "What Institute Residence Fee is listed for Indian national B.Des students in the revised IIT Delhi 2025 entry fee circular?",
+        "gold_pages": [
+          [
+            "Deb7feb486f",
+            2
+          ]
+        ],
+        "top_3_pages": [
+          [
+            "Deb7feb486f",
+            2
+          ],
+          [
+            "Deb7feb486f",
+            1
+          ],
+          [
+            "D2177a2504d",
+            1
+          ]
+        ],
+        "recall_at_3": 1.0,
+        "reciprocal_rank": 1.0
+      },
+      {
+        "id": "R06",
+        "type": "ocr",
+        "question": "How long is maternity leave with assistantship in the IIT Delhi revised leave rules for female research scholars?",
+        "gold_pages": [
+          [
+            "D3bd6196ac3",
+            4
+          ]
+        ],
+        "top_3_pages": [
+          [
+            "Da6b8f33057",
+            2
+          ],
+          [
+            "D0727544ba7",
+            2
+          ],
+          [
+            "Db1e166aff0",
+            3
+          ]
+        ],
+        "recall_at_3": 0.0,
+        "reciprocal_rank": 0
+      },
+      {
+        "id": "R07",
+        "type": "ocr",
+        "question": "When applying to University of Delhi for a fee refund, can I submit a cancelled cheque instead of a bank passbook copy?",
+        "gold_pages": [
+          [
+            "D04eeee343a",
+            2
+          ]
+        ],
+        "top_3_pages": [
+          [
+            "D2177a2504d",
+            1
+          ],
+          [
+            "Db76f028d93",
+            2
+          ],
+          [
+            "D68a7840994",
+            2
+          ]
+        ],
+        "recall_at_3": 0.0,
+        "reciprocal_rank": 0
+      },
+      {
+        "id": "R08",
+        "type": "scope",
+        "question": "Which University of Delhi student grievance committee addresses the functioning of university hostels?",
+        "gold_pages": [
+          [
+            "D4cc7d35816",
+            2
+          ]
+        ],
+        "top_3_pages": [
+          [
+            "D4cc7d35816",
+            1
+          ],
+          [
+            "Dd461da79b2",
+            1
+          ],
+          [
+            "D6f2f7c3a5a",
+            1
+          ]
+        ],
+        "recall_at_3": 0.0,
+        "reciprocal_rank": 0
+      },
+      {
+        "id": "R09",
+        "type": "tables",
+        "question": "Where is the six-month maximum duration for IIT Delhi visiting student registration on the visiting-student proforma?",
+        "gold_pages": [
+          [
+            "Db76f028d93",
+            2
+          ]
+        ],
+        "top_3_pages": [
+          [
+            "Db76f028d93",
+            1
+          ],
+          [
+            "Db76f028d93",
+            2
+          ],
+          [
+            "D2177a2504d",
+            1
+          ]
+        ],
+        "recall_at_3": 1.0,
+        "reciprocal_rank": 0.5
+      }
+    ],
+    "improved": [
+      {
+        "id": "R01",
+        "type": "ocr",
+        "question": "What date does IIT Delhi's second semester 2026-27 online academic fee collection start?",
+        "gold_pages": [
+          [
+            "Da30a44dd5a",
+            5
+          ]
+        ],
+        "top_3_pages": [
+          [
+            "D6d4288ae57",
+            7
+          ],
+          [
+            "Da30a44dd5a",
+            8
+          ],
+          [
+            "Da30a44dd5a",
+            5
+          ]
+        ],
+        "recall_at_3": 1.0,
+        "reciprocal_rank": 0.3333333333333333
+      },
+      {
+        "id": "R02",
+        "type": "dates",
+        "question": "Which IIT Delhi 2026-27 fee circular gives the 2027-01-16 deadline for eligible MSR and PhD students to email a fellowship certificate?",
+        "gold_pages": [
+          [
+            "Da30a44dd5a",
+            5
+          ]
+        ],
+        "top_3_pages": [
+          [
+            "Da30a44dd5a",
+            5
+          ],
+          [
+            "D9cf586b3f1",
+            1
+          ],
+          [
+            "D68a7840994",
+            2
+          ]
+        ],
+        "recall_at_3": 1.0,
+        "reciprocal_rank": 1.0
+      },
+      {
+        "id": "R03",
+        "type": "ocr",
+        "question": "Where are the instructions for paying July 2026 IIT Delhi first semester fees without a late fee?",
+        "gold_pages": [
+          [
+            "D6d4288ae57",
+            5
+          ]
+        ],
+        "top_3_pages": [
+          [
+            "D6d4288ae57",
+            5
+          ],
+          [
+            "Dcc5d2fd08e",
+            4
+          ],
+          [
+            "Ddcb441a607",
+            7
+          ]
+        ],
+        "recall_at_3": 1.0,
+        "reciprocal_rank": 1.0
+      },
+      {
+        "id": "R04",
+        "type": "tables",
+        "question": "In revised IIT Delhi 2025 UG entry fees, what is the B.Tech tuition fee for general OBC EWS students with family income up to five lakh?",
+        "gold_pages": [
+          [
+            "Deb7feb486f",
+            1
+          ]
+        ],
+        "top_3_pages": [
+          [
+            "Deb7feb486f",
+            1
+          ],
+          [
+            "Deb7feb486f",
+            2
+          ],
+          [
+            "D14d8cf1d77",
+            1
+          ]
+        ],
+        "recall_at_3": 1.0,
+        "reciprocal_rank": 1.0
+      },
+      {
+        "id": "R05",
+        "type": "tables",
+        "question": "What Institute Residence Fee is listed for Indian national B.Des students in the revised IIT Delhi 2025 entry fee circular?",
+        "gold_pages": [
+          [
+            "Deb7feb486f",
+            2
+          ]
+        ],
+        "top_3_pages": [
+          [
+            "D2177a2504d",
+            1
+          ],
+          [
+            "Deb7feb486f",
+            1
+          ],
+          [
+            "Dcc5d2fd08e",
+            1
+          ]
+        ],
+        "recall_at_3": 0.0,
+        "reciprocal_rank": 0.16666666666666666
+      },
+      {
+        "id": "R06",
+        "type": "ocr",
+        "question": "How long is maternity leave with assistantship in the IIT Delhi revised leave rules for female research scholars?",
+        "gold_pages": [
+          [
+            "D3bd6196ac3",
+            4
+          ]
+        ],
+        "top_3_pages": [
+          [
+            "D3bd6196ac3",
+            4
+          ],
+          [
+            "D3bd6196ac3",
+            2
+          ],
+          [
+            "D3bd6196ac3",
+            3
+          ]
+        ],
+        "recall_at_3": 1.0,
+        "reciprocal_rank": 1.0
+      },
+      {
+        "id": "R07",
+        "type": "ocr",
+        "question": "When applying to University of Delhi for a fee refund, can I submit a cancelled cheque instead of a bank passbook copy?",
+        "gold_pages": [
+          [
+            "D04eeee343a",
+            2
+          ]
+        ],
+        "top_3_pages": [
+          [
+            "D04eeee343a",
+            2
+          ],
+          [
+            "D04eeee343a",
+            1
+          ],
+          [
+            "De2e031bdff",
+            5
+          ]
+        ],
+        "recall_at_3": 1.0,
+        "reciprocal_rank": 1.0
+      },
+      {
+        "id": "R08",
+        "type": "scope",
+        "question": "Which University of Delhi student grievance committee addresses the functioning of university hostels?",
+        "gold_pages": [
+          [
+            "D4cc7d35816",
+            2
+          ]
+        ],
+        "top_3_pages": [
+          [
+            "D4cc7d35816",
+            2
+          ],
+          [
+            "D4cc7d35816",
+            1
+          ],
+          [
+            "Dd03d830c4d",
+            2
+          ]
+        ],
+        "recall_at_3": 1.0,
+        "reciprocal_rank": 1.0
+      },
+      {
+        "id": "R09",
+        "type": "tables",
+        "question": "Where is the six-month maximum duration for IIT Delhi visiting student registration on the visiting-student proforma?",
+        "gold_pages": [
+          [
+            "Db76f028d93",
+            2
+          ]
+        ],
+        "top_3_pages": [
+          [
+            "Db76f028d93",
+            1
+          ],
+          [
+            "D8dde6390b6",
+            1
+          ],
+          [
+            "Db76f028d93",
+            2
+          ]
+        ],
+        "recall_at_3": 1.0,
+        "reciprocal_rank": 0.3333333333333333
+      }
+    ]
+  }
+}

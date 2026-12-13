@@ -1,0 +1,11 @@
+[
+  {"id":"R01","type":"ocr","question":"What date does IIT Delhi's second semester 2026-27 online academic fee collection start?","gold_pages":[["Da30a44dd5a",5]]},
+  {"id":"R02","type":"dates","question":"Which IIT Delhi 2026-27 fee circular gives the 2027-01-16 deadline for eligible MSR and PhD students to email a fellowship certificate?","gold_pages":[["Da30a44dd5a",5]]},
+  {"id":"R03","type":"ocr","question":"Where are the instructions for paying July 2026 IIT Delhi first semester fees without a late fee?","gold_pages":[["D6d4288ae57",5]]},
+  {"id":"R04","type":"tables","question":"In revised IIT Delhi 2025 UG entry fees, what is the B.Tech tuition fee for general OBC EWS students with family income up to five lakh?","gold_pages":[["Deb7feb486f",1]]},
+  {"id":"R05","type":"tables","question":"What Institute Residence Fee is listed for Indian national B.Des students in the revised IIT Delhi 2025 entry fee circular?","gold_pages":[["Deb7feb486f",2]]},
+  {"id":"R06","type":"ocr","question":"How long is maternity leave with assistantship in the IIT Delhi revised leave rules for female research scholars?","gold_pages":[["D3bd6196ac3",4]]},
+  {"id":"R07","type":"ocr","question":"When applying to University of Delhi for a fee refund, can I submit a cancelled cheque instead of a bank passbook copy?","gold_pages":[["D04eeee343a",2]]},
+  {"id":"R08","type":"scope","question":"Which University of Delhi student grievance committee addresses the functioning of university hostels?","gold_pages":[["D4cc7d35816",2]]},
+  {"id":"R09","type":"tables","question":"Where is the six-month maximum duration for IIT Delhi visiting student registration on the visiting-student proforma?","gold_pages":[["Db76f028d93",2]]}
+]

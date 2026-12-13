@@ -1,0 +1,18 @@
+[theme]
+base = "light"
+primaryColor = "#245846"
+backgroundColor = "#F7F6F0"
+secondaryBackgroundColor = "#ECEDE4"
+textColor = "#202F27"
+font = "sans-serif"
+
+[browser]
+gatherUsageStats = false
+
+[client]
+showErrorDetails = "none"
+toolbarMode = "minimal"
+
+[server]
+maxMessageSize = 1
+enableStaticServing = true
