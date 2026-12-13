@@ -5,6 +5,12 @@ import json
 import logging
 from time import perf_counter
 
+LOGGER = logging.getLogger("atrisi.latency")
+LOGGER.setLevel(logging.INFO)
+LOGGER.propagate = False
+if not LOGGER.handlers:
+    LOGGER.addHandler(logging.StreamHandler())
+
 
 class Timings:
     def __init__(self) -> None:
@@ -20,7 +26,7 @@ class Timings:
             self.ms[name] = self.ms.get(name, 0.0) + elapsed
 
     def log(self) -> None:
-        logging.getLogger("streamlit.runtime").info(
+        LOGGER.info(
             "notice_latency_ms %s",
             json.dumps({name: round(value, 3) for name, value in self.ms.items()}, sort_keys=True),
         )

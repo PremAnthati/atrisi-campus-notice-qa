@@ -58,6 +58,14 @@ class EvaluationTests(unittest.TestCase):
         self.assertEqual(study["tp"] + study["fn"], 24)
         self.assertEqual(len(study["cases"]), 51)
 
+    def test_telemetry_emits_stage_durations(self):
+        timings = Timings()
+        with timings.stage("retrieval"):
+            pass
+        with self.assertLogs("atrisi.latency", level="INFO") as captured:
+            timings.log()
+        self.assertRegex(captured.output[0], r'notice_latency_ms \{"retrieval": [0-9.]+\}')
+
 
 class GenerationTests(unittest.TestCase):
     def setUp(self):
